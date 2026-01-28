@@ -1,0 +1,149 @@
+/*yourside*/
+
+.yourside{
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    /* background-position: center; */
+    background-image: url("./AdvIMG/ysbg.png");
+    backdrop-filter: blur(5px);
+}
+
+
+.yourside h1{
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    margin-bottom: 30px;
+    padding-top: 96px;
+    padding-bottom: 10px;
+    
+}
+
+.yourside h1 span{
+    color: rgb(91, 156, 241);
+    margin-left: 15px;
+    
+}
+
+
+.yourside .yourside_box {
+    width: 95%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    top: 10%;
+    
+}
+
+.yourside .yourside_box .profile{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    margin: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    transition: 0.4s;
+    background-color: white;
+}
+
+.profile .info p{
+    opacity: 0;
+    visibility: hidden;
+    padding-left: 30px;
+}
+
+.tour-prof:hover{
+    height: 350px;
+    
+}
+
+.profile:hover .info p{
+    opacity: 1;
+    visibility: visible;
+}
+
+.yourside .yourside_box .profile:hover{
+    border-radius: 20px;
+    height: 300px;
+}
+
+.yourside .yourside_box .profile img{
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.5);
+    z-index: 2;
+    transition: 0.4s;
+}
+
+.yourside .yourside_box .profile:hover img{
+    border-radius: 20px;
+    margin-top: -230px;
+}
+
+.yourside .yourside_box .profile .info{
+    position: absolute;
+    text-align: center;
+    top: 20%;
+    transition: 0.4s;
+
+}
+
+.yourside .yourside_box .profile:hover .info{
+    top: 60%;
+}
+
+.yourside .yourside_box .profile .info .name{
+    color: #150745;
+    
+    font-weight: bold;
+}
+
+.yourside .yourside_box .profile .info .bio{
+    width: 200px;
+    text-align: center;
+    margin: 0 autp 10px auto;
+    font-weight: bold;
+}
+
+/* .actbtn{
+    width: 150px;
+    height: 40px;
+    border-radius: 50px;
+    display: block;
+    margin: 0 auto;
+    border: 1px solid gray;
+    box-shadow: inset 0px 0px 20px rgba(0, 0, 0, 0.8);
+} */
+
+.actbtn{
+    width: 200px;
+    background-color: #bfd1f1;
+    border-radius: 100px;
+    box-shadow: #24478750 0 -25px 18px -14px inset, #24478757 0 1px 2px, #24478757 0 2px 4px, #24478757 0 4px 8px, #24478757 0 8px 16px, #24478757 0 16px 32px;
+    color: rgb(4, 0, 45);
+    cursor: pointer;
+    display: inline-block;
+    font-family: CerebriSans-Regular, -apple-system, system-ui, Roboto, sans-serif;
+    padding: 7px 20px;
+    text-align: center;
+    text-decoration: none;
+    transition: all 250ms;
+    border: 0;
+    font-size: 16px;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    margin-top: 15px;
+}

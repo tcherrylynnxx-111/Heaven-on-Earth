@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camping Holiday Quiz</title>
+
+    <style>
+        body {
+            /* font-family: ""; */
+            text-align: center;
+            padding-top: 20px;
+            background-color: rgb(211, 130, 73);
+        }
+
+        .question-box {
+            margin: 20px auto;
+            width: 300px;
+            padding: 20px;
+            border: 2px solid #000;
+            border-radius: 10px;
+            background: rgb(230, 219, 200);
+        }
+
+        .question-box p{
+            font-size: 20px;
+        }
+
+        h2{
+            font-size: 32px;
+            margin: 5px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Camping Holiday Quiz</h2>
+
+    <!-- Question 1 -->
+
+    <div class="qb1" style="display: flex;">
+        <div class="question-box" style="margin-left: 200px;">
+            <p><b>What do campers sleep in during a camping trip?</b></p>
+            <button onclick="checkAnswer(this, 'wrong')">Car showroom</button>
+            <button onclick="checkAnswer(this, 'wrong')">Castle</button>
+            <button onclick="checkAnswer(this, 'correct')">Tent</button>
+            <button onclick="checkAnswer(this, 'wrong')">Office</button>
+            
+            
+        </div>
+    
+        <!-- Question 2 -->
+        <div class="question-box" style="margin-right: 200px;">
+            <p><b>What do campers usually bring to see in the dark?</b></p>
+            <button onclick="checkAnswer(this, 'correct')">Flashlight</button>
+            <button onclick="checkAnswer(this, 'wrong')">Sunglasses</button>
+            <button onclick="checkAnswer(this, 'wrong')">Paintbrush</button>
+            <button onclick="checkAnswer(this, 'wrong')">Remote</button>
+        </div>
+    </div>
+
+    <div class="qb2" style="display: flex;">
+        <!-- Question 3 -->
+    <div class="question-box" style="margin-left: 200px;">
+        <p><b>What do you need to make a campfire?</b></p>
+        <button onclick="checkAnswer(this, 'wrong')">Chocolate</button>
+        <button onclick="checkAnswer(this, 'correct')">Wood</button>
+        <button onclick="checkAnswer(this, 'wrong')">Paper</button>
+        <button onclick="checkAnswer(this, 'wrong')">Ice</button>
+    </div>
+
+    <!-- Question 4 -->
+    <div class="question-box" style="margin-right: 200px;">
+        <p><b>What do campers use to make their food warm?</b></p>
+        <button onclick="checkAnswer(this, 'correct')">Portable Oven</button>
+        <button onclick="checkAnswer(this, 'wrong')">Iron</button>
+        <button onclick="checkAnswer(this, 'wrong')">Bag</button>
+        <button onclick="checkAnswer(this, 'wrong')">Cooler box</button>
+    </div>
+    </div>
+
+    <script>
+        function checkAnswer(button, type) {
+            const box = button.parentElement; 
+            const buttons = box.querySelectorAll("button"); 
+
+            
+            buttons.forEach(btn => {
+                btn.style.backgroundColor = "";
+            });
+
+       
+            if (type === "correct") {
+                button.style.backgroundColor = "lightgreen";
+            } else {
+                button.style.backgroundColor = "lightcoral";
+            }
+        }
+    </script>
+
+</body>
+</html>

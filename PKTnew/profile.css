@@ -1,0 +1,152 @@
+/* *{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+} */
+
+/* body{
+    font-family: sans-serif;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #a5b1c2;
+    font-family: 'poppins';
+    position: relative;
+    color: #fff;
+} */
+
+.prof{
+    /* font-family: "Montserrat", sans-serif; */
+    padding: 0;
+    padding-left: 50px;
+    padding-right: 30px;
+    display: flex;
+    flex-direction: row;
+    /* justify-content: center; */
+    align-items: center;
+    position: relative;
+}
+
+
+.profile-card{
+    margin: 105px 50px 20px 20px;
+    height: 350px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(241, 229, 213);
+    border-radius: 10px;
+    box-shadow: 1px 3px 10px rgb(236, 181, 109), -10px -5px 20px rgb(236, 181, 109);
+
+}
+
+.profile-content{
+    padding-inline: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-picture{
+
+    width: 120px;
+    height: 120px;
+    background-color: #aaa;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1px solid #261f1c;
+    position: relative;
+    top: 0px;
+
+}
+    
+
+.profile-picture img{
+    max-width: 100%;
+    transition: 0.5s ease;
+    cursor: pointer;
+}
+
+.profile-picture img:hover{
+    transform: scale(1.08);
+}
+
+.profile-name{
+    margin-top: 10px;
+    font-size: 24px;
+    font-weight: bold;
+    color: #261f1c;
+    text-transform: capitalize;
+}
+
+
+.profile-description{
+    margin-top: 5px;
+    color: #261f1c;
+    font-size: 14px;
+    text-align: center;
+}
+
+.social-icons{
+    margin-top: 20px;
+    list-style: none;
+    padding: 0;
+    display: flex;
+    color: #261f1c;
+}
+
+.social-icons li{
+    display: inline-block;
+    color: #261f1c;
+}
+
+.social-icons a{
+    margin: 10px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    transition: 0.3s ease;
+    font-size: 15px;
+    color: #261f1c;
+}
+
+.social-icons a:hover{
+    background: rgb(236, 181, 109);
+    color: #010101;
+    box-shadow: 0 0 5px rgb(236, 181, 109),
+                 0 0 25px rgb(236, 181, 109),
+                    0 0 50px rgb(236, 181, 109),
+                   0 0 75px rgb(236, 181, 109);
+}
+
+
+.thank{
+    margin-top: 30px;
+    width: 600px;
+    height: 350px;
+    border-radius: 40px;
+    background: transparent;
+    backdrop-filter: blur(5px);
+    padding: 20px;
+}
+
+.thank h1{
+    text-align: center;
+    font-weight: bold;
+    font-size: 40px;
+    padding: 10px;
+}
+.thank p{
+    font-size: 20px;
+    line-height: 30px;
+}

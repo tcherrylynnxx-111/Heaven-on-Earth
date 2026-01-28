@@ -1,0 +1,84 @@
+/* *{
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+} */
+
+/* .header{
+    text-align: center;
+    padding: 32px;
+}
+
+.header h1{
+    font-family: 'Sacramento' ;
+    font-size: 50px;
+
+} */
+
+.ob{
+    padding: 0px 70px;
+}
+
+.row4{
+    max-width: 1440px;
+    margin:0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.column4{
+    flex: 25%;
+    max-width: 25%;
+}
+.img-hover-zoom{
+    height: auto;
+    overflow: hidden;
+    border: 5px solid #261f1c; 
+    position: relative;
+}
+
+.img-hover-zoom img{
+    vertical-align: middle;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    transition: transform .5s ease;
+}
+
+
+.img-hover-zoom h1{
+    color: #fff;
+    visibility: hidden;
+    position: absolute;
+    top: -8px;
+    left: 30px;
+    z-index: 1000;
+    opacity: 0;
+}
+
+.img-hover-zoom:hover h1{
+    opacity: 1;
+    visibility: visible;
+    
+}
+.img-hover-zoom:hover img{
+    transform: scale(1.5);
+}
+
+
+
+@media screen and (max-width: 800px){
+    .column4{
+        flex: 50%;
+        max-width: 50%;
+    }
+}
+
+@media screen and (max-width: 500px){
+    .column4{
+        flex: 100%;
+        max-width: 100%;
+    }
+}

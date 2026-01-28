@@ -1,0 +1,95 @@
+.review{
+    margin: 0;
+    padding: 0;
+    background: #261f1c;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* font-family: sans-serif; */
+}
+
+.review h1{
+    font-size: 40px;
+    padding-top: 100px;
+    text-align: center;
+    align-items: center;
+
+}
+
+.string-container {
+    position: relative;
+    width: 100%;
+    /* max-width: 1100px; */
+    height: 300px;
+    margin-top: 50px
+}
+
+.string {
+    position: absolute;
+    top: 40px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #444;
+}
+.card-group {
+    position: absolute;
+    top: 40px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 40px;
+}
+.polaroid {
+    margin: 10px;
+    width: 200px;
+    height: 200px;
+    background: white;
+    border-radius: 4px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    position: relative;
+    transform: rotate(var(--tilt));
+}
+.polaroid img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 3px;
+    background: #ddd;
+}
+
+
+.clip {
+    width: 10px;
+    height: 25px;
+    background: #ffe9d0;
+    border-radius: 2px;
+    position: absolute;
+    top: -25px;
+    left: calc(50% - 5px);
+}
+.pf{
+width: 45px;
+height: 42px;
+border-radius: 50%;
+margin-left: 0px;
+margin-top: 10px;
+margin-right: 10px;
+background-size: cover;
+}
+.fa-solid{
+    margin-top: 10px;
+}
+.rev i{
+    font-size: 12px;
+}
+.rev p{
+    font-size: 8px;
+    margin: 2px 0px;
+    color: rgb(67, 44, 13);
+}

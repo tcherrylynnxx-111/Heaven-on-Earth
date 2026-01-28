@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hanging Polaroid Cards</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<style>
+    /* body {
+        margin: 0;
+        padding: 0;
+        background: #261f1c;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: sans-serif;
+    } */
+
+    .review{
+        margin: 0;
+        padding: 0;
+        background: #261f1c;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        font-family: sans-serif;
+    }
+
+    .string-container {
+        position: relative;
+        width: 90%;
+        max-width: 1100px;
+        height: 350px;
+    }
+
+    .string {
+        position: absolute;
+        top: 40px;
+        left: 0;
+        right: 0;
+        height: 3px;
+        background: #444;
+    }
+    .card-group {
+        position: absolute;
+        top: 40px;
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        padding: 0 40px;
+    }
+    .polaroid {
+        margin: 10px;
+        width: 150px;
+        height: 180px;
+        background: white;
+        border-radius: 4px;
+        box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 10px;
+        position: relative;
+        transform: rotate(var(--tilt));
+    }
+    .polaroid img {
+        width: 100%;
+        height: 120px;
+        object-fit: cover;
+        border-radius: 3px;
+        background: #ddd;
+    }
+
+
+    .clip {
+        width: 10px;
+        height: 25px;
+        background: #ffe9d0;
+        border-radius: 2px;
+        position: absolute;
+        top: -25px;
+        left: calc(50% - 5px);
+    }
+    .pf{
+    width: 45px;
+    height: 42px;
+    border-radius: 50%;
+    margin-left: 0px;
+    margin-top: 10px;
+    margin-right: 10px;
+    background-size: cover;
+    }
+    .fa-solid{
+        margin-top: 10px;
+    }
+    .rev i{
+        font-size: 12px;
+    }
+    .rev p{
+        font-size: 8px;
+        margin: 2px 0px;
+    }
+</style>
+
+</head>
+<body>
+
+    <section class="review">
+        <div class="string-container">
+            <div class="string"></div>
+        
+            <div class="card-group">
+                <!-- CARD 1 -->
+                <div class="polaroid" style="--tilt: -5deg;">
+                    <div class="clip"></div>
+                    <img src="./CruIMG/act.jpg" alt="image 1">
+        
+                    <div class="und" style="display: flex; flex-direction: row;">
+                        <div class="pf" style="background-image: url(./IMG/pf1.jpg);"></div>
+                        <div class="rev" style="display: flex; flex-direction: column;">
+                            <div class="star" style="position: flex; flex-direction: row;">
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            </div>
+                            <p>
+                                The trip was DIVINE!  <br>
+                                Join it. Trust me.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- CARD 2 -->
+                <div class="polaroid" style="--tilt: 2deg;">
+                    <div class="clip"></div>
+                    <img src="./CruIMG/act.jpg" alt="image 2">
+                    <div class="und" style="display: flex; flex-direction: row;">
+                        <div class="pf" style="background-image: url(./IMG/pf2.jpg);"></div>
+                        <div class="rev" style="display: flex; flex-direction: column;">
+                            <div class="star" style="position: flex; flex-direction: row;">
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star-half-stroke" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            
+                            </div>
+                            <p>
+                                Such an enjoyable  <br>experience
+                                thanks to this travel site.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- CARD 3 -->
+                <div class="polaroid" style="--tilt: -4deg;">
+                    <div class="clip"></div>
+                    <img src="./CruIMG/act.jpg" alt="image 3">
+                    <div class="und" style="display: flex; flex-direction: row;">
+                        <div class="pf" style="background-image: url(./IMG/pf3.jpg);"></div>
+                        <div class="rev" style="display: flex; flex-direction: column;">
+                            <div class="star" style="position: flex; flex-direction: row;">
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star-half-stroke" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            </div>
+                            <p>
+                                It was Fantastic.  <br>
+                                Love with my whole <br>
+                                heart.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- CARD 4 -->
+                <div class="polaroid" style="--tilt: 4deg;">
+                    <div class="clip"></div>
+                    <img src="./CruIMG/act.jpg" alt="image 4">
+                    <div class="und" style="display: flex; flex-direction: row;">
+                        <div class="pf" style="background-image: url(./IMG/pf4.jpg);"></div>
+                        <div class="rev" style="display: flex; flex-direction: column;">
+                            <div class="star" style="position: flex; flex-direction: row;">
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            </div>
+                            <p>
+                                Super convenient and reliable. <br>
+                                My trip went perfectly. 
+                                
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- CARD 5 -->
+                <div class="polaroid" style="--tilt: -3deg;">
+                    <div class="clip"></div>
+                    <img src="./CruIMG/act.jpg" alt="image 5">
+                    <div class="und" style="display: flex; flex-direction: row;">
+                        <div class="pf" style="background-image: url(./IMG/pf5.jpg);"></div>
+                        <div class="rev" style="display: flex; flex-direction: column;">
+                            <div class="star" style="position: flex; flex-direction: row;">
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            </div>
+                            <p>
+                                Never felt that much good.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+        
+                <!-- CARD 6 -->
+                <div class="polaroid" style="--tilt: 3deg;">
+                    <div class="clip"></div>
+                    <img src="./CruIMG/act.jpg" alt="image 6">
+                    <div class="und" style="display: flex; flex-direction: row;">
+                        <div class="pf" style="background-image: url(./IMG/pf6.jpg);"></div>
+                        <div class="rev" style="display: flex; flex-direction: column;">
+                            <div class="star" style="position: flex; flex-direction: row;">
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            <i class="fa-solid fa-star" style="color: rgb(67, 44, 13); text-align: center;"></i>
+                            </div>
+                            <p>
+                                The servic was on PEAK.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+        </div>
+    </section>
+
+
+
+</body>
+</html>
+

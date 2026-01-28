@@ -1,0 +1,96 @@
+/* *{
+    background: linear-gradient(to bottom, #91aad6, #91aad6),
+		url("https://www.transparenttextures.com/patterns/asfalt-light.png");
+    
+    font-family: sans-serif;
+} */
+
+
+.ha{
+
+    background: linear-gradient(to bottom, #ffffff, #ffffff),
+		url("https://www.transparenttextures.com/patterns/asfalt-light.png");
+    width: 100%;
+    padding: 0px 0;
+}
+
+.ha h1{
+    padding-top: 30px;
+    font-size: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.ha h1 span{
+    color: rgb(0, 0, 71);
+    margin-right: 15px;
+    font-weight: bolder;
+    font-size: 43px;
+    padding-left: 15px;
+}
+
+
+
+.ha .ha_box{
+    width: 95%;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-gap: 15px;
+}
+
+.ha .ha_box .ha_card{
+    width: 275px;
+    height: 300px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    background: white;
+    /* backdrop-filter: blur(10px) brightness(0.8); */
+}
+
+.ha .ha_box .ha_card .ha_image{
+    width: 250px;
+    height: 200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.ha .ha_box .ha_card .ha_image img{
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    transition: 0.3s;
+}
+
+.ha .ha_box .ha_card .ha_image:hover img{
+    transform: scale(1.1);
+}
+
+.ha .ha_box .ha_card .ha_info{
+    background: white;
+    /* backdrop-filter: blur(10px) brightness(0.8); */
+}
+
+.ha .ha_box .ha_card .ha_info h2{
+    width: 70%;
+    text-align: center;
+    margin: 3px auto 3px auto;
+    font-size: 25px;
+    color: rgb(0, 0, 71);
+    background: white;
+    /* backdrop-filter: blur(10px) brightness(0.8); */
+}
+
+.ha .ha_box .ha_card .ha_info p{
+    text-align: center;
+    margin-top: 2px;
+    line-height: 21px;
+    font-weight: bold;
+    color: rgb(0, 2, 38);
+    background: white;
+    /* backdrop-filter: blur(10px) brightness(0.8); */
+}

@@ -1,0 +1,217 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+} */
+/* 
+body{
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    background: gray;
+    align-items: center;
+} */
+
+.package{
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+    background: #261f1c;
+    align-items: center;
+}
+
+.packtitle{
+    color: rgb(241, 229, 213);
+    font-size: 3rem;
+    margin-bottom: 20px;
+    text-align: center; 
+    margin-bottom: 30px;
+}
+
+/* .package .pack h1{
+    display: none;
+} */
+
+.container3{
+    display: flex;
+    /* height: 400px; */
+}
+
+.card3{
+    /* margin-top: 7%; */
+    margin-bottom: 0;
+    margin-top: 0px;
+    width: 300px;
+    height: 370px;
+    margin-left: 7px;
+    margin-right: 7px;
+    /* margin: 10px; */
+    border-radius: 50px;
+    box-shadow: 5px 5px 20px black;
+    overflow: hidden;
+}
+
+.card3 img{
+    height: 370px;
+    width: 300px;
+    border-radius: 50px;
+    transition: .5s;
+    object-fit: cover;
+}
+
+.intro{
+    top: 1880px;
+    height: 60px;
+    width: 280px;
+    border-radius: 40px;
+    padding: 6px;
+    margin-left: 10px;
+    box-sizing: border-box;
+    position: absolute;
+    bottom: 130px;
+    background: rgb(27, 27, 27, .5); 
+    color: white;
+    transition: .5s;
+
+}
+
+.intro h1{
+    line-height: 30px;
+    margin: 10px;
+    font-size: 30px;
+    text-align: center
+    ;
+}
+
+.intro p{
+    font-size: 17px;
+    margin: 10px;
+    /* margin-left: 50px; */
+    margin-top: 5px;
+    margin-bottom: 10px;
+    visibility: hidden;
+    opacity: 0;
+    /* font-family: monospace; */
+}
+
+.intro .pp1{
+    margin-left: 75px;
+}
+.intro .pp2{
+    margin-left: 75px;
+}
+.intro .pp3{
+    margin-left: 73px;
+}
+.intro .pp4{
+    margin-left: 50px;
+}
+
+.intro span{
+    font-weight: bold;
+}
+
+.intro .trek{
+    width: 110px;
+    height: 70px;
+    border-radius: 15px;
+    margin: 5px;
+    object-fit: cover;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.intro .trekking1{
+    margin-left: 16px;
+}
+
+.intro .explore{
+    width: 150px;
+    height: 40px;
+    border-radius: 50px;
+    display: block;
+    margin: 0 auto;
+    /* border: 1px solid gray; */
+    /* box-shadow: inset 0px 0px 20px rgba(0, 0, 0, 0.8); */
+    opacity: 0;
+    visibility: hidden;
+}
+
+.intro .explore1{
+    box-shadow: inset 0px 0px 20px #667ca4e4;
+    border: 1px solid #667ca4 ;
+}
+.intro .explore2{
+    box-shadow: inset 0px 0px 20px  rgba(245, 133, 152, 0.95);
+    border: 1px solid rgb(245, 133, 152);
+ }
+.intro .explore3{
+    box-shadow: inset 0px 0px 20px #95b44ef4;
+    border: 1px solid #95b44e;
+}
+.intro .explore4{
+    box-shadow: inset 0px 0px 20px rgba(201, 95, 20, 0.95);
+    border: 1px solid rgb(201, 95, 20);
+}
+
+.card3:hover{
+    cursor: pointer;
+}
+
+.card3:hover .intro{
+    top: 1750px;
+    height: 280px;
+}
+
+.card3:hover .intro1{
+    /* height: 290px; */
+    /* bottom: 20px; */
+    background: #5e6d88; 
+}
+
+.card3:hover .intro2{
+    /* height: 290px; */
+    /* bottom: 20px; */
+    background: pink
+    ; 
+}
+
+.card3:hover .intro3{
+    /* height: 290px; */
+    /* bottom: 20px; */
+    background: #8DA750; 
+}
+
+.card3:hover .intro4{
+    /* height: 290px; */
+    /* bottom: 20px; */
+    background: rgb(201, 95, 20); 
+}
+
+.card3:hover h1{
+    padding-bottom: 6px;
+    border-bottom: 1px solid white;
+    font-weight: bold;
+}
+
+.card3:hover p{
+    opacity: 1;
+    visibility: visible;
+}
+
+.card3:hover img{
+    transform: scale(1.2);
+}
+
+.card3:hover .trek{
+    opacity: 1;
+    visibility: visible;
+    transform: scale(1.1);
+}
+
+.card3:hover .explore{
+    opacity: 1;
+    visibility: visible;
+}

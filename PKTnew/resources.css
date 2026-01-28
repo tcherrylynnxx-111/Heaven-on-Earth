@@ -1,0 +1,124 @@
+/* *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+} */
+
+.main{
+    /* width: 100%;
+    height: 100vh; */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background: rgb(240,240,240); */
+}
+
+.icon{
+    width: 100px;
+    height: 100px;
+    border-radius: 100px;
+    background: #fff;
+    margin: 20px;
+    text-align: center;
+    font-size: 50px;
+    line-height: 100px;
+    font-family: sans-serif;
+    overflow: hidden;
+    box-shadow: 5px 10px 20px rabg(150,150,150,.3);
+    transition: all .3s ease-out;
+}
+
+
+.icon:hover{
+    width: 400px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #fff;
+}
+
+.icon:hover i{
+    color: #fff;
+}
+
+.icon .fa-object-group{
+    color: #1a6de8;
+}
+
+.wireframe:hover{
+    background-color: #1a6de8;
+}
+
+
+
+.icon .fa-pinterest-p{
+    color: #ce1d1d;
+}
+
+.pt:hover{
+    background-color:  #ce1d1d;
+}
+
+.icon .fa-google{
+    color: black ;
+}
+
+.gg:hover{
+    background: black;
+}
+
+.icon .fa-figma{
+    color: #a0c6ff;
+}
+
+.fg:hover{
+    background-color:  #a0c6ff;
+}      
+
+.icon .fa-html5{
+    color: #de8123c5;
+}
+
+.h:hover{
+    background-color:#de8123c5;
+    color: #fff;
+}
+
+.icon .fa-css3-alt{
+    color: #004ec3;
+}
+
+.css:hover{
+    background-color:#004ec3;
+}
+ 
+.icon .fa-square-js{
+    color: #004ec3;
+}
+
+.js:hover{
+    background-color:#004ec3;
+    color: #fff;
+}
+
+
+/* responsive */
+
+@media only screen and (min-width:320px) and (max-width:991px){
+    .main{
+        flex-direction: column;
+    }
+}
+
+.main .icon span{
+    color: #fff;
+}
+
+.icon .text{
+    color: lightgreen;
+}
+
+.text:hover{
+    background-color: lightgreen;
+}
